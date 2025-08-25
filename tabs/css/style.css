@@ -1,0 +1,58 @@
+.wrapper {
+    font-family: Inter;
+    overflow: auto;
+}
+
+.main {}
+
+.tabs {
+    margin: 30px;
+}
+
+.container {
+    margin: 50px;
+    padding: 15px;
+}
+
+.tabs__inner {
+    border: 4px solid #000;
+    border-radius: 25px;
+    padding: 50px;
+}
+
+.tabs__nav {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 30px;
+    font-size: 24px;
+}
+
+.tabs__item {}
+
+.tabs__link {
+    background-color: transparent;
+    font-size: 24px;
+}
+
+.tabs__text {
+    font-size: 30px;
+}
+
+.tabs__modal {
+    margin: 30px;
+    height: 100px;
+    background-color: #000;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal__text {
+    color: #fff;
+    font-size: 24px;
+}
+
+.hidden{
+    display: none;
+}
